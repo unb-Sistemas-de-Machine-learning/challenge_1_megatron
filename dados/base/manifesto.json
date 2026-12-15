@@ -1,9 +1,9 @@
 {
   "fonte": "PubMed E-utilities",
-  "gerado_em": "2026-12-07",
+  "gerado_em": "2026-12-15",
   "consultas": 345,
-  "falhas": 2,
-  "artigos": 1067,
-  "sha256": "f8b9d36a89b618bd869d2e70c20a11db6bb4bb0b6101b69d3033ce50183ca7db",
+  "falhas": 3,
+  "artigos": 1037,
+  "sha256": "b0a688e2e8de1eb3a1c10a8ab248ad336e682cfdc9a86bf4603520ae71eab787",
   "script": "scripts/ingere_pubmed.py"
 }
